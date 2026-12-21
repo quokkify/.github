@@ -22,6 +22,7 @@ Tools and workflows for agents working with real-world tasks and documents.
 |---|---|
 | [`skills`](https://github.com/quokkify/skills) | Portable skills and workflows for AI agents, with safety-focused execution patterns. |
 | [`office-sandbox`](https://github.com/quokkify/office-sandbox) | A runtime image for processing potentially untrusted Office documents in isolated workflows. Isolation is applied by an external launcher. |
+| [`hermes-worker-sandbox`](https://github.com/quokkify/hermes-worker-sandbox) | A terminal image with Python, Node.js, and JDK in which Hermes kanban workers clone, build, and test repositories. |
 
 ### 🚀 CI/CD and project foundations
 
@@ -33,15 +34,16 @@ Reusable automation to help projects start consistently and ship with confidence
 | [`renovate-presets`](https://github.com/quokkify/renovate-presets) | Shared configuration for consistent dependency updates. |
 | [`java-test-automation-template`](https://github.com/quokkify/java-test-automation-template) | A starting point for Java test automation with q4j, TestNG, and Gradle. |
 
-### 🧩 GitHub Actions
+### 🧩 GitHub Actions and plugins
 
-Focused actions you can adopt individually.
+Focused actions and plugins you can adopt individually.
 
 | Project | What it does |
 |---|---|
 | [`compose-health-check-action`](https://github.com/quokkify/compose-health-check-action) | Runs Docker Compose health checks with useful diagnostics. |
 | [`allure-report-action`](https://github.com/quokkify/allure-report-action) | Builds Allure reports and pull request test summaries. |
 | [`gh-pages-subdir-action`](https://github.com/quokkify/gh-pages-subdir-action) | Publishes sites and reports to separate GitHub Pages subdirectories. |
+| [`allure-plugin-gh-pages`](https://github.com/quokkify/allure-plugin-gh-pages) | An Allure Report 3 plugin that publishes the report to a GitHub Pages branch. |
 
 ### 🧪 Quality and architecture
 
